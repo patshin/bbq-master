@@ -7,7 +7,8 @@ import { MenuScene } from "./scenes/MenuScene";
 import "./style.css";
 
 new Phaser.Game({
-  type: Phaser.AUTO,
+  // Canvas avoids WebGL texture corruption seen on some Safari/WebKit GPUs.
+  type: Phaser.CANVAS,
   parent: "game-root",
   width: DESIGN_WIDTH,
   height: DESIGN_HEIGHT,
