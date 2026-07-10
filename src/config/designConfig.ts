@@ -10,13 +10,12 @@ export const SCREEN_TEMPLATE_KEYS = {
 } as const;
 
 export const SCREEN_TEMPLATE_PATHS = {
-  home: "/ui/screens/home.png",
-  gameplay: "/ui/screens/gameplay.png",
-  taskReward: "/ui/screens/task-reward.png",
-  pause: "/ui/screens/pause.png",
-  result: "/ui/screens/result.png"
+  home: `${import.meta.env.BASE_URL}ui/screens/home.png`,
+  gameplay: `${import.meta.env.BASE_URL}ui/screens/gameplay.png`,
+  taskReward: `${import.meta.env.BASE_URL}ui/screens/task-reward.png`,
+  pause: `${import.meta.env.BASE_URL}ui/screens/pause.png`,
+  result: `${import.meta.env.BASE_URL}ui/screens/result.png`
 } as const;
 
 export const TEMPLATE_DEPTH = 0;
 export const HIT_ZONE_DEPTH = 100;
-
